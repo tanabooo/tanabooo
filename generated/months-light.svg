@@ -24,10 +24,10 @@
 <path d="M511.50 196.00 V162.84 A4.00 4.00 0 0 1 515.50 158.84 H531.50 A4.00 4.00 0 0 1 535.50 162.84 V196.00 Z" fill="#7d7d85"/>
 <text x="523.5" y="212" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#6e6e78" font-weight="400" text-anchor="middle">Oct</text>
 <text x="523.5" y="224" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" fill="#6e6e78" font-weight="400" text-anchor="middle">2026</text>
-<path d="M636.50 196.00 V178.99 A4.00 4.00 0 0 1 640.50 174.99 H656.50 A4.00 4.00 0 0 1 660.50 178.99 V196.00 Z" fill="#7d7d85"/>
+<path d="M636.50 196.00 V179.20 A4.00 4.00 0 0 1 640.50 175.20 H656.50 A4.00 4.00 0 0 1 660.50 179.20 V196.00 Z" fill="#7d7d85"/>
 <text x="648.5" y="212" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#6e6e78" font-weight="400" text-anchor="middle">Nov</text>
 <text x="648.5" y="224" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" fill="#6e6e78" font-weight="400" text-anchor="middle">2026</text>
-<rect x="761.50" y="195.17" width="24.00" height="0.83" fill="#7d7d85"/>
+<rect x="761.50" y="194.89" width="24.00" height="1.11" fill="#7d7d85"/>
 <text x="773.5" y="212" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" fill="#6e6e78" font-weight="400" text-anchor="middle">Dec</text>
 <text x="773.5" y="224" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" fill="#6e6e78" font-weight="400" text-anchor="middle">2026</text>
 </svg>
